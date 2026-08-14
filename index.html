@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CAREER.INC — Building Beyond</title>
-<meta name="description" content="DNOIN.INC is an architecture studio designing residential, commercial and civic projects that build beyond the ordinary.">
+<meta name="description" content="CAREER.INC is an architecture studio designing residential, commercial and civic projects that build beyond the ordinary.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +20,7 @@
   <input type="checkbox" id="nav-toggle-check" class="nav-toggle-check">
 
   <div class="header-inner">
-    <a href="#" class="logo">CAREER<span>.INC</span></a>
+    <a href="#main" class="logo logo-light">CAREER<span>.INC</span></a>
 
     <nav class="main-nav" aria-label="Primary">
       <ul>
@@ -42,13 +42,27 @@
   </div>
 
   <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile">
-    <ul>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#about">About us</a></li>
-      <li><a href="#blog">Blog</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <a class="btn btn-dark" href="#contact">Get started</a>
+    <label for="nav-toggle-check" class="mobile-menu-close" aria-label="Close menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </label>
+    <div class="mobile-menu-body">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="mobile-menu-actions">
+        <a class="btn btn-light" href="#contact">
+          Get started
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-outline-light" href="#contact">
+          Contact us
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
   </nav>
 </header>
 
@@ -58,22 +72,18 @@
   <section class="hero">
     <div class="hero-media">
       <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80" alt="A modern glass-fronted house with warm interior lighting set against a wooded hillside at dusk">
-      <div class="hero-scrim"></div>
     </div>
-
-    <p class="hero-quote">According to Vitruvius, the architect should strive to fulfill<br class="lb"> each of these three attributes as well as possible.</p>
 
     <div class="hero-content">
       <h1 class="hero-title">Building<br><em>Beyond</em></h1>
+      <div class="hero-side">
+        <h2>Architecture can mean</h2>
+        <p>A general term to describe buildings and other physical structures.</p>
+      </div>
       <a class="btn btn-light" href="#contact">
         Contact us
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
-    </div>
-
-    <div class="hero-side">
-      <h2>Architecture<br>can mean</h2>
-      <p>A general term to describe buildings and other physical structures.</p>
     </div>
 
     <div class="hero-dots" role="tablist" aria-label="Hero slides">
@@ -88,7 +98,6 @@
   <!-- ABOUT -->
   <section class="about" id="about">
     <div class="section-inner about-grid">
-      <p class="eyebrow"><span class="bullet" aria-hidden="true"></span> About Us</p>
       <p class="about-text">The art and science of designing buildings and nonbuilding structures. The style of design and method of construction of buildings and other physical structures.</p>
     </div>
   </section>
@@ -136,6 +145,7 @@
   <!-- FEATURED WORKS (top-right panel content) -->
   <section class="featured-works">
     <div class="section-inner">
+      <h2 class="visually-hidden">Featured Works</h2>
       <div class="project-grid">
         <article class="project-card">
           <div class="project-media">
@@ -262,8 +272,8 @@
 <footer class="site-footer" id="contact">
   <div class="section-inner footer-inner">
     <div>
-      <a href="#" class="logo logo-light">CAREER<span>.INC</span></a>
-      <p>Building beyond what's expected, one structure at a time.</p>
+      <a href="#main" class="logo logo-light">CAREER<span>.INC</span></a>
+      <p>Building beyond what's expected.</p>
     </div>
     <nav aria-label="Footer">
       <ul>
@@ -273,9 +283,17 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <p class="footer-copy">© 2026 CAREER.INC. All rights reserved.</p>
+    <p class="footer-copy">Powered by CSOFT. Copyright © CSOFT.</p>
   </div>
 </footer>
+
+<script>
+  document.querySelectorAll('.mobile-menu-body a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      document.getElementById('nav-toggle-check').checked = false;
+    });
+  });
+</script>
 
 </body>
 </html>
